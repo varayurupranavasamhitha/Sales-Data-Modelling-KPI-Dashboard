@@ -1,0 +1,11 @@
+product_id,product_name,category,revenue,profit,orders,units,margin_pct
+P0098,Kids Product 98,Clothing,829112.99,319536.37,340,623,38.54
+P0097,Tables Product 97,Furniture,727002.16,210808.19,333,643,29.0
+P0083,Storage Product 83,Furniture,696707.32,183997.09,308,591,26.41
+P0099,Appliances Product 99,Home & Kitchen,694713.08,228439.03,313,649,32.88
+P0050,Appliances Product 50,Home & Kitchen,668335.4,202509.2,290,563,30.3
+P0059,Cookware Product 59,Home & Kitchen,657900.64,196912.42,262,517,29.93
+P0080,Kids Product 80,Clothing,641466.95,161426.0,331,635,25.17
+P0067,Women Product 67,Clothing,634806.49,144816.99,286,550,22.81
+P0012,Chairs Product 12,Furniture,568744.91,196533.07,215,416,34.56
+P0094,Paper Product 94,Office Supplies,523043.31,78887.19,318,639,15.08

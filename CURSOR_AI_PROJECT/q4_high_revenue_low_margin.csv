@@ -1,0 +1,11 @@
+product_id,product_name,category,revenue,profit,orders,units,margin_pct
+P0089,Cookware Product 89,Home & Kitchen,500882.46,47954.6,303,599,9.57
+P0066,Mobiles Product 66,Electronics,416699.07,50271.42,276,515,12.06
+P0064,Cookware Product 64,Home & Kitchen,404482.19,43197.62,247,477,10.68
+P0036,Kids Product 36,Clothing,390397.92,44653.92,206,392,11.44
+P0086,Printers Product 86,Office Supplies,376562.28,40666.98,298,570,10.8
+P0068,Stationery Product 68,Office Supplies,368800.81,45124.27,314,638,12.24
+P0024,Paper Product 24,Office Supplies,344116.9,27169.08,200,383,7.9
+P0040,Appliances Product 40,Home & Kitchen,328348.43,27185.03,206,387,8.28
+P0027,Men Product 27,Clothing,316750.73,40381.89,195,358,12.75
+P0009,Accessories Product 9,Electronics,302628.96,36422.43,172,339,12.04

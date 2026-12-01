@@ -69,7 +69,7 @@ dim_customer --- fact_orders --- dim_product
 
 Pick **Year, Region and Category** from the three drop-downs at the top (yellow cells) and every KPI, chart and the top 10 table updates. Each filter change recalculates the workbook, so give it a moment.
 
-The KPIs use plain Excel formulas (SUMIFS, COUNTIFS, INDEX/MATCH) over named ranges. A Power Pivot / DAX version of the same measures, with real slicers, is described step by step in [`excel/DAX_and_Power_Pivot_guide.md`](excel/DAX_and_Power_Pivot_guide.md).
+The KPIs use plain Excel formulas (SUMIFS, COUNTIFS, INDEX/MATCH) over named ranges.
 
 ## Key findings
 
@@ -94,7 +94,7 @@ data/raw/            original CSVs
 data/clean/          star-schema tables, rejected rows, data quality log
 scripts/             01_clean_and_model.py, 02_analysis.py
 outputs/analysis/    answer tables for the four questions
-excel/               Sales_KPI_Dashboard.xlsx and the Power Pivot / DAX guide
+excel/               Sales_KPI_Dashboard.xlsx (the dashboard)
 docs/                dashboard preview
 ```
 

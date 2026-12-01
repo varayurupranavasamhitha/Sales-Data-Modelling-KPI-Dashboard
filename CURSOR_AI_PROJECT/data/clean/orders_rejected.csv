@@ -1,0 +1,11 @@
+order_id,order_date,customer_id,product_id,region_id,quantity,discount,sales_amount,cost_amount,profit,reject_reason
+O001395,,C00105,P0083,R009,2,0.0,2496.04,1735.06,760.98,invalid order_date ('not_a_date')
+O002162,,C00234,P0028,R017,2,0.05,1154.9,1039.42,115.48,invalid order_date ('not_a_date')
+O005547,,C01362,P0047,R011,2,0.05,937.25,812.16,125.09,invalid order_date ('not_a_date')
+O006688,,C00481,P0058,R004,2,0.05,907.72,718.12,189.6,invalid order_date ('not_a_date')
+O008392,,C00787,P0033,R018,1,0.0,709.39,488.41,220.98,invalid order_date ('not_a_date')
+O009516,,C00610,P0004,R008,1,0.0,1026.06,686.46,339.6,invalid order_date ('not_a_date')
+O010789,,C00896,P0068,R014,1,0.0,615.54,507.33,108.21,invalid order_date ('not_a_date')
+O011295,,C01933,P0070,R012,2,0.0,121.18,75.88,45.3,invalid order_date ('not_a_date')
+O012416,,C01709,P0086,R014,1,0.0,695.92,589.29,106.63,invalid order_date ('not_a_date')
+O018414,,C01371,P0097,R019,1,0.05,1148.41,802.79,345.62,invalid order_date ('not_a_date')

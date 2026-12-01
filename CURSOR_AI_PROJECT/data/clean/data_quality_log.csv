@@ -1,0 +1,13 @@
+table,issue,rows_affected,action
+customers,exact duplicate rows,10,"dropped, kept first occurrence"
+customers,duplicate customer_id after removing exact dups,0,none left
+products,"category casing/whitespace ('electronics', 'OFFICE SUPPLIES', 'Furniture ')",12,trimmed and title-cased
+products,category does not match sub-category (e.g. 'Women' under Electronics),12,"flagged, category corrected from sub-category"
+regions,"no issues found (20 unique states, 5 regions)",0,copied as dim_region
+orders,exact duplicate transactions,50,dropped
+orders,invalid order_date ('not_a_date'),10,moved to orders_rejected.csv - a sale without a date cannot be placed in time
+orders,blank customer_id,60,"kept, mapped to C_UNKNOWN (the revenue is real)"
+orders,blank product_id,35,"kept, mapped to P_UNKNOWN (shows as category 'Unknown')"
+orders,negative quantity (returns),15,"kept, is_return = True"
+orders,return rows with positive cost_amount (sales - cost != profit),15,cost_amount negated so sales - cost = profit
+orders,rows in -> rows in fact,25050,25050 raw -> 24990 fact rows
